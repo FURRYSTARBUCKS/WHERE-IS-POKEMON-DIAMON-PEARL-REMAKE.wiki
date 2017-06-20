@@ -1,0 +1,3 @@
+Welcome to the WHERE-IS-POKEMON-DIAMON-PEARL-REMAKE wiki!
+
+PLEAS NO SWEARING ON MY ACCOUNT!!!!!!!!!!!!!!!!!!!!!!
