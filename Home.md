@@ -1,0 +1,1 @@
+Welcome to the WHERE-IS-POKEMON-DIAMON-PEARL-REMAKE wiki!
